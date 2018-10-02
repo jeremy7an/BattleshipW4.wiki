@@ -29,4 +29,40 @@ The codes have been fully documented when the team received the project where al
 
 [[FunctionalIssueImages/week4fissuerandom.PNG]]
 
+## New features that could be added
 
+Mute button - In order to game the game without any sound effects, in case the music is distracting either one of the players.
+
+![default](https://user-images.githubusercontent.com/43191261/46374734-fd931f80-c6c3-11e8-95e7-6908e12f9f88.png)
+
+Timer - In order to track the time for a certain move, thus the game will be more balanced.
+
+![default](https://user-images.githubusercontent.com/43191261/46374494-675ef980-c6c3-11e8-9073-124ddba77fb7.png)
+
+Help button - This button will take a place in the main menu, thus new players can look for the instractions and the rules of the game inside the game itself, no extra research are required, everything will be provided.
+
+![default](https://user-images.githubusercontent.com/43191261/46374570-95443e00-c6c3-11e8-835a-fa5c243ac097.png)
+
+## Unused and unneeded files 
+
+Explosion picture and animation was not used in the game 
+
+![explosion](https://user-images.githubusercontent.com/43191261/46373670-367dc500-c6c1-11e8-8489-c3a698f0f01a.png)
+
+File Dialog does not apear in the game (active and inactive)
+
+![filedialog_background](https://user-images.githubusercontent.com/43191261/46373710-53b29380-c6c1-11e8-90ff-b4d7deaabfc1.png)
+
+The sound system for the Battleship game does not work
+
+Such sound files can be found in the game directory:
+
+* Error.wav
+* Hit.wav
+* Horrordrone.mp3
+* Lose.wav
+* Sink.wav
+* SwinGameStart.ogg
+* SwinGameStart.wav
+* watershot.wav
+* winner.wav
