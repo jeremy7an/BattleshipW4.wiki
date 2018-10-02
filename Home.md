@@ -8,7 +8,7 @@ Team:
 ## How much of the code has been documented:
 The codes have been fully documented when the team received the project where all the vb files has its function and method explained in comments. XML documentation is also found with clear summary of what each code does.
 
-## Functional Issues
+## Functional Issues 
 1. The mouse pointer does not align with the position the player wish to place the ships.
 [[FunctionalIssueImages/week4functionalissue.PNG]]
 
@@ -31,15 +31,15 @@ The codes have been fully documented when the team received the project where al
 
 ## New features that could be added
 
-Mute button - In order to game the game without any sound effects, in case the music is distracting either one of the players.
+### Mute button - In order to play the game without any sound effects, in case the music is distracting one of the players.
 
 ![default](https://user-images.githubusercontent.com/43191261/46374734-fd931f80-c6c3-11e8-95e7-6908e12f9f88.png)
 
-Timer - In order to track the time for a certain move, thus the game will be more balanced.
+### Timer - In order to track the time for a certain move, thus the game will be more balanced.
 
 ![default](https://user-images.githubusercontent.com/43191261/46374494-675ef980-c6c3-11e8-9073-124ddba77fb7.png)
 
-Help button - This button will take a place in the main menu, thus new players can look for the instractions and the rules of the game inside the game itself, no extra research are required, everything will be provided.
+### Help button - This button will take a place in the main menu, thus new players can look for the instractions and the rules of the game inside the game itself, no extra research are required, everything will be provided.
 
 ![default](https://user-images.githubusercontent.com/43191261/46374570-95443e00-c6c3-11e8-835a-fa5c243ac097.png)
 
