@@ -16,6 +16,8 @@
 
 ### Add in the explosion animation for when the ship is hit
 
+### Add a warning sign when a player have 1 ship left
+
 ### Horn sound when a certain player wins, and sad trombone when player lose.
 
 ### Horn.wav
