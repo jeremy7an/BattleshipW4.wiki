@@ -16,7 +16,7 @@
 
 ### Add in the explosion animation for when the ship is hit
 
-### Horn sound when a certain player wins, and sad trombone for his opponent.
+### Horn sound when a certain player wins, and sad trombone when player lose.
 
 ### Horn.wav
 
