@@ -12,9 +12,9 @@
 
 ![default](https://user-images.githubusercontent.com/43191261/46374570-95443e00-c6c3-11e8-835a-fa5c243ac097.png)
 
-### Be able to change background color in settings, in oder to play with more comfort
+### Add in background music for when the game is running
 
-![default](https://user-images.githubusercontent.com/43191261/46694833-6dfbec80-cc40-11e8-83e7-d5fe623657bd.png)
+### Add in the explosion animation for when the ship is hit
 
 ### Horn sound when a certain player wins, and sad trombone for his opponent.
 
