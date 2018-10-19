@@ -39,3 +39,31 @@
 ### Headshake.wav
 
 ![default](https://user-images.githubusercontent.com/43191261/46695386-047cdd80-cc42-11e8-9f93-e49fbe596adf.png)
+
+## Features that were implemented
+
+
+### Another "Miss" sound. 
+
+### Added "background" music feature 
+
+### Added new "error" sound. 
+
+### Added working FAQ button , needs improvements 
+
+### Added "explosion" animation that was not used.
+
+
+
+## Features to be added in the future (in process)
+
+
+### "Trombone" sound when one of the players lose
+
+### "Horn" sound when one of the players win
+
+### Instructions/help/faq was documented but not yet implemented inside the faq button
+
+### "Mute" button is being tested and soon to be implemented
+
+### Most of the sound effects were replaced by new ones, the sounds were downloaded from http://soundbible.com
