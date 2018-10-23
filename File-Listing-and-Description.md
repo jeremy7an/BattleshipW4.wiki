@@ -115,6 +115,8 @@
 - Swinburne.jpg - Swinburne logo image
 - SwinGameAni.jpg - Swingame image
 - SwinGameAni.png - Swingame pattern image
+- mute.png - Mute icon
+- unmute.png - Unmute icon
 
 **panels**
 - FileDialog.txt - Contains information related to code and fonts loading and images
@@ -129,6 +131,10 @@
 - SwinGameStart.wav - SwinGame intro sound
 - watershot.wav - Water shots sound
 - winner.wav - Winner sound effect
+- airhorn.mp3 - new Winner sound effect
+- oof.mp3 - new hit sound effect
+- pirates_background_music.mp3 - new background music for the game
+- trombone.mp3 - new lose sound effect
 
 **highscores.txt** - List of highscores in Game
 
