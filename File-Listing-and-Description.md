@@ -115,8 +115,6 @@
 - Swinburne.jpg - Swinburne logo image
 - SwinGameAni.jpg - Swingame image
 - SwinGameAni.png - Swingame pattern image
-- mute.png - Mute icon
-- unmute.png - Unmute icon
 
 **panels**
 - FileDialog.txt - Contains information related to code and fonts loading and images
