@@ -93,3 +93,19 @@ Change "|" to "||"
 * Ai difficulty is all set to Hard
 
 Change them appropriately
+
+* Allignment bug
+
+row = Convert.ToInt32(Math.Floor((mouse.Y) / (CELL_HEIGHT + CELL_GAP))); missing minus field top. Add it in to fix
+
+* Hit count error
+
+ Number of shots doesn’t add up in game (Shots=Splashes+Shots) Fix: Remove _shots += from method and add in into the switch case for miss and hit
+
+* Hit animation is splash animation instead of hit animation
+
+Change Splash.png to Explosion.png from GameResources LoadImage Method
+
+* High score not recorded 
+
+Add in SaveScores() in ReadHighScore()
