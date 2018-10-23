@@ -131,10 +131,10 @@
 - SwinGameStart.wav - SwinGame intro sound
 - watershot.wav - Water shots sound
 - winner.wav - Winner sound effect
-- airhorn.mp3 - new Winner sound effect
-- oof.mp3 - new hit sound effect
-- pirates_background_music.mp3 - new background music for the game
-- trombone.mp3 - new lose sound effect
+- airhorn.wav - new Winner sound effect
+- oof.wav - new hit sound effect
+- background_music.mp3 - new background music for the game
+- trombone.wav - new lose sound effect
 
 **highscores.txt** - List of highscores in Game
 
