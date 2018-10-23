@@ -8,7 +8,7 @@ Team:
 ## How much of the code has been documented:
 The codes have been fully documented when the team received the project where all the vb files has its function and method explained in comments. XML documentation is also found with clear summary of what each code does.
 
-## Functional Issues 
+## Functional Issues (Found on Beginning)
 1. The mouse pointer does not align with the position the player wish to place the ships.
 [[FunctionalIssueImages/week4functionalissue.PNG]]
 
@@ -28,3 +28,7 @@ The codes have been fully documented when the team received the project where al
 **(The ship is randomized as shown below)**
 
 [[FunctionalIssueImages/week4fissuerandom.PNG]]
+
+## Functional Issues (Found on Converted Code)
+
+Refer to Documented Errors and Bugs
