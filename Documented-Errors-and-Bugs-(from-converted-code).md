@@ -85,3 +85,11 @@ case TileView.Ship:
 	./src/UtilityFunctions.cs(299,10): error CS1061: Type `SwinGameSDK.Sprite' does not contain a definition for `animationHasEnded' and no extension method `animationHasEnded' of type `SwinGameSDK.Sprite' could be found. Are you missing an assembly reference?
 
 Rename animatedHasEnded to AnimationHasEnded
+
+* Some syntax errors not shown but in errors and need to find yourself and change it such as or syntax
+
+Change "|" to "||" 
+
+* Ai difficulty is all set to Hard
+
+Change them appropriately
